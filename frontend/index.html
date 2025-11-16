@@ -1,0 +1,94 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Fund Me App</title>
+    <script src="./index.js" type="module">
+    </script>
+</head>
+    <button id = "connect-button" > Connect </button>
+    <button id = "withdraw-button" > Withdraw </button>
+    <button id = "balance-button" > Balance </button>
+    <form>
+         <label for="fund-amount">ETH Amount</label>
+        <input type="number" id = "fund-amount" placeholder="0.1"/> 
+        <button id = "fund-button" > Fund </button>
+
+    </form>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Fund Me App</title>
+    <script src="./index.js" type="module"></script>
+    <style>
+      body {
+        box-sizing: border-box;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      }
+      .box {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        width: 30%;
+
+      }
+      #form {
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        padding: 20px;
+        border-radius: 10px;
+        width: 100%;
+      }
+      #fund-button {
+        padding: 10px;
+      }
+      .buttons {
+        background-color: #04aa6d;
+        color: white;
+        padding: 10px 10px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        float: right;
+        margin: 10px;
+      }
+
+      #fund-amount{
+        padding: 10px 10px;
+        border: 2px solid black;
+        border-radius: 4px;
+        cursor: pointer;
+        float: right;
+        margin: 10px;
+      }
+      #label{
+                padding: 10px 10px;
+        border-radius: 4px;
+        cursor: pointer;
+        float: right;
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <form id="form">
+        <button id="connect-button" class="buttons">Connect</button>
+        <button id="withdraw-button" class="buttons">Withdraw</button>
+        <button id="balance-button" class="buttons">Balance</button>
+
+        <label for="fund-amount" id = "label">ETH Amount</label>
+        <input type="number" id="fund-amount" placeholder="0.1" />
+        <button id="fund-button" class="buttons" id="fund-button">Fund</button>
+      </form>
+    </div>
+  </body>
+</html>

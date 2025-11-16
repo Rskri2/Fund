@@ -1,0 +1,16 @@
+frontend/node_modules
+
+hardhat-fund-me/node_modules
+hardhat-fund-me/.env
+hardhat-fund-me/cache
+hardhat-fund-me/artifacts
+
+hardhat-fund-me/typechain
+hardhat-fund-me/typechain-types
+
+
+hardhat-fund-me/coverage
+hardhat-fund-me/coverage.json
+
+gas-report.txt
+hardhat-fund-me/ignition/deployments/chain-31337
